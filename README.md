@@ -28,7 +28,7 @@ O índice completo está abaixo; a seção [Rodar o piloto](#rodar-o-piloto) tra
 
 ---
 
-Repositório aberto para estudar como escrever prompts em português e quanto isso custa em tokens, e um plugin de skills para o agente aplicar esse método. O manifesto está em [`MANIFESTO.md`](MANIFESTO.md). As hipóteses de token, registradas antes da contagem, estão em [`HIPOTESES.md`](HIPOTESES.md) e [`HIPOTESES-v1.md`](HIPOTESES-v1.md). A tese sobre quem escreve, ainda sem participante, está em [`HIPOTESES-v2.md`](HIPOTESES-v2.md). O teste de abreviações como “vc” e “qd” está registrado em [`HIPOTESES-v3.md`](HIPOTESES-v3.md), ainda sem contagem. A entrada do plugin está em [`skills/using-prompt-ptbr/SKILL.md`](skills/using-prompt-ptbr/SKILL.md).
+Repositório aberto para estudar como escrever prompts em português e quanto isso custa em tokens, e um plugin de skills para o agente aplicar esse método. O manifesto está em [`MANIFESTO.md`](MANIFESTO.md). As hipóteses de token, registradas antes da contagem, estão em [`HIPOTESES.md`](HIPOTESES.md) e [`HIPOTESES-v1.md`](HIPOTESES-v1.md). A tese sobre quem escreve, ainda sem participante, está em [`HIPOTESES-v2.md`](HIPOTESES-v2.md). O teste de abreviações como “vc” e “qd” está registrado em [`HIPOTESES-v3.md`](HIPOTESES-v3.md). A entrada do plugin está em [`skills/using-prompt-ptbr/SKILL.md`](skills/using-prompt-ptbr/SKILL.md).
 
 A tese pública é esta: prompts em português podem ser claros, acessíveis e adequados ao contexto lusófono. O custo de tokenização em relação ao inglês é real e depende do vocabulário. Ele não se resolve com a sigla ABNT, com a retirada de acentos nem com a obrigação de pensar em inglês. Resolve-se, quando se resolve, com instrução menos ambígua e com medição do fluxo inteiro: entrada, saída e retrabalho.
 
@@ -52,7 +52,7 @@ No Cursor, abra este repositório: a pasta `.cursor/skills` repete `skills/`, po
 - [Hipóteses](HIPOTESES.md). H1 a H5 pré-registradas, com limiar, escopo e o que uma contagem de tokens não pode decidir.
 - [Hipóteses v1](HIPOTESES-v1.md). H6, forma controlada contra a instrução otimizada, e H7, formato da saída, ainda sem chamada de modelo.
 - [Hipóteses v2](HIPOTESES-v2.md). H8, omissão de critério por quem escreve, com lista fechada contra escrita livre. Desenho registrado, ainda sem participante.
-- [Hipóteses v3](HIPOTESES-v3.md). H9, abreviar palavras comuns (“vc”, “q”, “pfv”) e os tokens, e H10, abreviar e a compreensão. Registradas antes da contagem.
+- [Hipóteses v3](HIPOTESES-v3.md). H9, abreviar palavras comuns (“vc”, “q”, “pfv”) e os tokens, e H10, abreviar e a compreensão. Registradas antes da contagem. H9 já tem número; H10 ainda não chamou modelo.
 - [Metodologia](docs/metodologia.md). Braços pareados, métricas, razão das somas, tokenizadores e ameaças à validade do piloto.
 - [Referências](docs/referencias.md). Fontes em formato de referência, com o que cada uma sustenta e o que não sustenta.
 
@@ -75,6 +75,7 @@ No Cursor, abra este repositório: a pasta `.cursor/skills` repete `skills/`, po
 - [Custo em dólar](benchmarks/results/custo_usd.md). Entrada dos doze prompts convertida pela tabela de 22 out. 2026. Só há dólar onde existem tokens medidos e preço verificado.
 - [Geração e qualidade](benchmarks/results/geracao_qualidade.md). Chamada ao modelo, nota automática, alucinação verificável, reprompt e dólar do fluxo. Nesta execução as linhas estão vazias: não havia chave de API.
 - [Razão medida na API](benchmarks/results/benchmark_api_ptbr_en.md). PT/EN só com o `usage` ou o `count_tokens` que o provedor devolve. Sem chamada, a linha não é preenchida com outro tokenizador. Gemini 3.8 Flash: 1,130 neste conjunto, em 22 nov. 2026. Claude e Sabiá seguem sem número.
+- [Abreviações](benchmarks/results/poc_v3_abreviacoes.md). H9: abreviar “você”, “que”, “por favor” e outras sete palavras nos doze prompts coloquiais não economizou token (−0,1% no `o200k_base`, compatível com H9). No léxico, “qd” custa 2 tokens e “quando”, 1, nos oito tokenizadores medidos.
 
 ### Avaliação
 
@@ -135,7 +136,8 @@ prompt-engineering-ptbr/
 │   ├── 04_gerar_e_avaliar.py
 │   ├── 05_controlado.py
 │   ├── 06_contar_tokens_claude.py
-│   └── 07_contar_tokens_gemini.py
+│   ├── 07_contar_tokens_gemini.py
+│   └── 08_abreviacoes.py
 └── evaluation/
     ├── automatico/
     ├── rubricas/
@@ -153,6 +155,7 @@ python3 -m venv .venv
 .venv/bin/python poc/03_custo.py
 .venv/bin/python poc/04_gerar_e_avaliar.py
 .venv/bin/python poc/05_controlado.py
+.venv/bin/python poc/08_abreviacoes.py
 ```
 
 Se `python3 -m venv` falhar por falta do pacote `python3-venv`, o `uv` cria o ambiente no lugar:

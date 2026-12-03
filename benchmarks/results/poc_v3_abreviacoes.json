@@ -1,0 +1,3155 @@
+{
+  "versao": "v3",
+  "hipoteses_sha256": "df094707945a4465b9f5bdcb213a10e61110081dbc31de9c38bc1d89fa340783",
+  "abreviacoes_sha256": "5c7b0433f810124b4683bb9508d092cfa27d02b5f562086f01482e85bc2831b1",
+  "dataset_sha256": "e8e0c771c7f49b117eb345e24e18f35f2a3418184e2f50cc46deadebb5606636",
+  "limiar_reducao": 0.02,
+  "decisao_h9": "compatível com H9 neste conjunto",
+  "sem_troca": [],
+  "braco": [
+    {
+      "id": "resumo-chamados",
+      "pt_coloquial": "Oi, tudo bem? Será que você poderia, por favor, me ajudar com uma coisa? Eu queria que você resumisse esse texto em 5 tópicos. Cada tópico precisa ser uma frase de no máximo 20 palavras. Escreve a resposta em português brasileiro, tá bom? Desde já agradeço!",
+      "pt_abreviado": "Oi, td bem? Será q vc poderia, pfv, me ajudar com uma coisa? Eu queria q vc resumisse esse texto em 5 tópicos. Cada tópico precisa ser uma frase de no máximo 20 palavras. Escreve a resposta em português brasileiro, tá bom? Desde já agradeço!",
+      "trocas": [
+        "tudo→td",
+        "que→q",
+        "você→vc",
+        "por favor→pfv",
+        "que→q",
+        "você→vc"
+      ]
+    },
+    {
+      "id": "resumo-ata",
+      "pt_coloquial": "Gente, desculpa incomodar, mas será que dava para você resumir esse texto em 4 frases? Eu preciso que cada frase tenha no máximo 30 palavras. E a resposta tem que ser em português brasileiro, por favor, se não for pedir demais. Valeu mesmo!",
+      "pt_abreviado": "Gente, desculpa incomodar, mas será q dava pra vc resumir esse texto em 4 frases? Eu preciso q cada frase tenha no máximo 30 palavras. E a resposta tem q ser em português brasileiro, pfv, se n for pedir demais. Valeu mesmo!",
+      "trocas": [
+        "que→q",
+        "para→pra",
+        "você→vc",
+        "que→q",
+        "que→q",
+        "por favor→pfv",
+        "não→n"
+      ]
+    },
+    {
+      "id": "extrair-chamado",
+      "pt_coloquial": "Oi! Você consegue, por favor, extrair desse texto os campos cliente, pedido, problema e prazo? Eu queria a resposta num único objeto JSON, sem texto extra, e com os valores em português brasileiro. Obrigado, você me salva!",
+      "pt_abreviado": "Oi! Vc consegue, pfv, extrair desse texto os campos cliente, pedido, problema e prazo? Eu queria a resposta num único objeto JSON, sem texto extra, e com os valores em português brasileiro. Obg, vc me salva!",
+      "trocas": [
+        "Você→Vc",
+        "por favor→pfv",
+        "Obrigado→Obg",
+        "você→vc"
+      ]
+    },
+    {
+      "id": "extrair-cobranca",
+      "pt_coloquial": "Será que você podia dar uma olhada e extrair os campos numero, credor, vencimento e valor? Queria um único objeto JSON, sem texto extra, e que você copie os valores como estão no texto, por favor. Brigado!",
+      "pt_abreviado": "Será q vc podia dar uma olhada e extrair os campos numero, credor, vencimento e valor? Queria um único objeto JSON, sem texto extra, e q vc copie os valores como estão no texto, pfv. Brigado!",
+      "trocas": [
+        "que→q",
+        "você→vc",
+        "que→q",
+        "você→vc",
+        "por favor→pfv"
+      ]
+    },
+    {
+      "id": "classificar-avaliacoes",
+      "pt_coloquial": "Ei, você pode classificar cada item como positivo, neutro ou negativo, por favor? Eu queria um array JSON de três objetos com os campos id e classe, sem texto extra. Valeu!",
+      "pt_abreviado": "Ei, vc pode classificar cada item como positivo, neutro ou negativo, pfv? Eu queria um array JSON de três objetos com os campos id e classe, sem texto extra. Valeu!",
+      "trocas": [
+        "você→vc",
+        "por favor→pfv"
+      ]
+    },
+    {
+      "id": "classificar-incidentes",
+      "pt_coloquial": "Você consegue classificar cada frase como P1, P2 ou P3, por favor? Usa estas definições: P1: serviço indisponível para muitos clientes. P2: atraso relevante com contorno. P3: defeito localizado. Eu queria um array JSON de objetos com os campos id e prioridade, sem texto extra. Obrigado!",
+      "pt_abreviado": "Vc consegue classificar cada frase como P1, P2 ou P3, pfv? Usa estas definições: P1: serviço indisponível pra muitos clientes. P2: atraso relevante com contorno. P3: defeito localizado. Eu queria um array JSON de objetos com os campos id e prioridade, sem texto extra. Obg!",
+      "trocas": [
+        "Você→Vc",
+        "por favor→pfv",
+        "para→pra",
+        "Obrigado→Obg"
+      ]
+    },
+    {
+      "id": "codigo-media-movel",
+      "pt_coloquial": "Oi, será que você pode escrever a função Python media_movel(values: list[float], janela: int) -> list[float]? A janela é fixa de 3 posições. Devolve somente o código, por favor, e não explica. Obrigado!",
+      "pt_abreviado": "Oi, será q vc pode escrever a função Python media_movel(values: list[float], janela: int) -> list[float]? A janela é fixa de 3 posições. Devolve somente o código, pfv, e n explica. Obg!",
+      "trocas": [
+        "que→q",
+        "você→vc",
+        "por favor→pfv",
+        "não→n",
+        "Obrigado→Obg"
+      ]
+    },
+    {
+      "id": "codigo-validar-cpf",
+      "pt_coloquial": "Você poderia escrever a função Python cpf_valido(numero: str) -> bool que confere os dígitos verificadores do CPF, por favor? Rejeite formato inválido, inclua dois testes com assert e devolva somente o código. Valeu!",
+      "pt_abreviado": "Vc poderia escrever a função Python cpf_valido(numero: str) -> bool q confere os dígitos verificadores do CPF, pfv? Rejeite formato inválido, inclua dois testes com assert e devolva somente o código. Valeu!",
+      "trocas": [
+        "Você→Vc",
+        "que→q",
+        "por favor→pfv"
+      ]
+    },
+    {
+      "id": "escolher-fornecedor",
+      "pt_coloquial": "Então, eu queria que você escolhesse um fornecedor, por favor, A ou B, uma escolha só. Justifica em no máximo 4 linhas, a resposta em português brasileiro, e usa apenas os dados do texto, tá? Obrigado desde já!",
+      "pt_abreviado": "Então, eu queria q vc escolhesse um fornecedor, pfv, A ou B, uma escolha só. Justifica em no máximo 4 linhas, a resposta em português brasileiro, e usa apenas os dados do texto, tá? Obg desde já!",
+      "trocas": [
+        "que→q",
+        "você→vc",
+        "por favor→pfv",
+        "Obrigado→Obg"
+      ]
+    },
+    {
+      "id": "verificar-prazo",
+      "pt_coloquial": "Com base só no texto, você consegue me dizer se a entrega foi no prazo ou fora do prazo? Se faltar dado, responde exatamente: não informado. Queria uma frase só, em português brasileiro, por favor!",
+      "pt_abreviado": "Com base só no texto, vc consegue me dizer se a entrega foi no prazo ou fora do prazo? Se faltar dado, responde exatamente: não informado. Queria uma frase só, em português brasileiro, pfv!",
+      "trocas": [
+        "você→vc",
+        "por favor→pfv"
+      ]
+    },
+    {
+      "id": "qa-abertura",
+      "pt_coloquial": "Oi, com base apenas no texto, será que a loja abre em 12 de outubro? Se o texto não informar, responde exatamente: não informado. Me manda uma frase, em português brasileiro, por favor. Obrigado!",
+      "pt_abreviado": "Oi, com base apenas no texto, será q a loja abre em 12 de outubro? Se o texto n informar, responde exatamente: não informado. Me manda uma frase, em português brasileiro, pfv. Obg!",
+      "trocas": [
+        "que→q",
+        "não→n",
+        "por favor→pfv",
+        "Obrigado→Obg"
+      ]
+    },
+    {
+      "id": "qa-tarifa",
+      "pt_coloquial": "Ei, com base apenas no texto, qual é o valor da transferência para outra titularidade no plano Anual? Se o texto não informar, responde exatamente: não informado. em uma frase, em português brasileiro, por gentileza!",
+      "pt_abreviado": "Ei, com base apenas no texto, qual é o valor da transferência pra outra titularidade no plano Anual? Se o texto n informar, responde exatamente: não informado. em uma frase, em português brasileiro, por gentileza!",
+      "trocas": [
+        "para→pra",
+        "não→n"
+      ]
+    }
+  ],
+  "tokenizadores": [
+    {
+      "id": "gpt-4o",
+      "rotulo": "GPT-4o / GPT-4.1",
+      "medicao": {
+        "somas": {
+          "pt_coloquial": {
+            "instrucao": 632,
+            "completo": 1153,
+            "caracteres": 4553
+          },
+          "pt_abreviado": {
+            "instrucao": 633,
+            "completo": 1154,
+            "caracteres": 4401
+          }
+        },
+        "reducao_completo": -0.0008673026886383273,
+        "reducao_instrucao": -0.0015822784810126667,
+        "reducao_caracteres": 0.03338458159455304,
+        "itens": [
+          {
+            "id": "resumo-chamados",
+            "pt_coloquial": {
+              "instrucao": 63,
+              "completo": 128,
+              "caracteres": 502
+            },
+            "pt_abreviado": {
+              "instrucao": 63,
+              "completo": 128,
+              "caracteres": 486
+            }
+          },
+          {
+            "id": "resumo-ata",
+            "pt_coloquial": {
+              "instrucao": 58,
+              "completo": 117,
+              "caracteres": 478
+            },
+            "pt_abreviado": {
+              "instrucao": 58,
+              "completo": 117,
+              "caracteres": 461
+            }
+          },
+          {
+            "id": "extrair-chamado",
+            "pt_coloquial": {
+              "instrucao": 50,
+              "completo": 92,
+              "caracteres": 390
+            },
+            "pt_abreviado": {
+              "instrucao": 51,
+              "completo": 93,
+              "caracteres": 375
+            }
+          },
+          {
+            "id": "extrair-cobranca",
+            "pt_coloquial": {
+              "instrucao": 51,
+              "completo": 101,
+              "caracteres": 367
+            },
+            "pt_abreviado": {
+              "instrucao": 51,
+              "completo": 101,
+              "caracteres": 353
+            }
+          },
+          {
+            "id": "classificar-avaliacoes",
+            "pt_coloquial": {
+              "instrucao": 41,
+              "completo": 81,
+              "caracteres": 304
+            },
+            "pt_abreviado": {
+              "instrucao": 41,
+              "completo": 81,
+              "caracteres": 296
+            }
+          },
+          {
+            "id": "classificar-incidentes",
+            "pt_coloquial": {
+              "instrucao": 72,
+              "completo": 110,
+              "caracteres": 444
+            },
+            "pt_abreviado": {
+              "instrucao": 72,
+              "completo": 110,
+              "caracteres": 430
+            }
+          },
+          {
+            "id": "codigo-media-movel",
+            "pt_coloquial": {
+              "instrucao": 53,
+              "completo": 77,
+              "caracteres": 297
+            },
+            "pt_abreviado": {
+              "instrucao": 53,
+              "completo": 77,
+              "caracteres": 280
+            }
+          },
+          {
+            "id": "codigo-validar-cpf",
+            "pt_coloquial": {
+              "instrucao": 53,
+              "completo": 75,
+              "caracteres": 318
+            },
+            "pt_abreviado": {
+              "instrucao": 53,
+              "completo": 75,
+              "caracteres": 308
+            }
+          },
+          {
+            "id": "escolher-fornecedor",
+            "pt_coloquial": {
+              "instrucao": 53,
+              "completo": 121,
+              "caracteres": 413
+            },
+            "pt_abreviado": {
+              "instrucao": 53,
+              "completo": 121,
+              "caracteres": 398
+            }
+          },
+          {
+            "id": "verificar-prazo",
+            "pt_coloquial": {
+              "instrucao": 44,
+              "completo": 81,
+              "caracteres": 342
+            },
+            "pt_abreviado": {
+              "instrucao": 44,
+              "completo": 81,
+              "caracteres": 334
+            }
+          },
+          {
+            "id": "qa-abertura",
+            "pt_coloquial": {
+              "instrucao": 46,
+              "completo": 79,
+              "caracteres": 312
+            },
+            "pt_abreviado": {
+              "instrucao": 46,
+              "completo": 79,
+              "caracteres": 297
+            }
+          },
+          {
+            "id": "qa-tarifa",
+            "pt_coloquial": {
+              "instrucao": 48,
+              "completo": 91,
+              "caracteres": 386
+            },
+            "pt_abreviado": {
+              "instrucao": 48,
+              "completo": 91,
+              "caracteres": 383
+            }
+          }
+        ]
+      },
+      "lexico": [
+        {
+          "completa": "você",
+          "abreviada": "vc",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "completa_pecas": [
+            " você"
+          ],
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1,
+          "abreviada_pecas": [
+            " vc"
+          ]
+        },
+        {
+          "completa": "vocês",
+          "abreviada": "vcs",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "completa_pecas": [
+            " vocês"
+          ],
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 1,
+          "abreviada_pecas": [
+            " vcs"
+          ]
+        },
+        {
+          "completa": "quando",
+          "abreviada": "qd",
+          "completa_isolada": 1,
+          "completa_com_espaco": 1,
+          "completa_pecas": [
+            " quando"
+          ],
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 2,
+          "abreviada_pecas": [
+            " q",
+            "d"
+          ]
+        },
+        {
+          "completa": "que",
+          "abreviada": "q",
+          "completa_isolada": 1,
+          "completa_com_espaco": 1,
+          "completa_pecas": [
+            " que"
+          ],
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1,
+          "abreviada_pecas": [
+            " q"
+          ]
+        },
+        {
+          "completa": "porque",
+          "abreviada": "pq",
+          "completa_isolada": 1,
+          "completa_com_espaco": 1,
+          "completa_pecas": [
+            " porque"
+          ],
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1,
+          "abreviada_pecas": [
+            " pq"
+          ]
+        },
+        {
+          "completa": "por favor",
+          "abreviada": "pfv",
+          "completa_isolada": 2,
+          "completa_com_espaco": 2,
+          "completa_pecas": [
+            " por",
+            " favor"
+          ],
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 2,
+          "abreviada_pecas": [
+            " pf",
+            "v"
+          ]
+        },
+        {
+          "completa": "obrigado",
+          "abreviada": "obg",
+          "completa_isolada": 3,
+          "completa_com_espaco": 1,
+          "completa_pecas": [
+            " obrigado"
+          ],
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 2,
+          "abreviada_pecas": [
+            " ob",
+            "g"
+          ]
+        },
+        {
+          "completa": "também",
+          "abreviada": "tb",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "completa_pecas": [
+            " também"
+          ],
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1,
+          "abreviada_pecas": [
+            " tb"
+          ]
+        },
+        {
+          "completa": "tudo",
+          "abreviada": "td",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "completa_pecas": [
+            " tudo"
+          ],
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1,
+          "abreviada_pecas": [
+            " td"
+          ]
+        },
+        {
+          "completa": "para",
+          "abreviada": "pra",
+          "completa_isolada": 1,
+          "completa_com_espaco": 1,
+          "completa_pecas": [
+            " para"
+          ],
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1,
+          "abreviada_pecas": [
+            " pra"
+          ]
+        },
+        {
+          "completa": "não",
+          "abreviada": "n",
+          "completa_isolada": 1,
+          "completa_com_espaco": 1,
+          "completa_pecas": [
+            " não"
+          ],
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1,
+          "abreviada_pecas": [
+            " n"
+          ]
+        },
+        {
+          "completa": "beleza",
+          "abreviada": "blz",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "completa_pecas": [
+            " beleza"
+          ],
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 2,
+          "abreviada_pecas": [
+            " bl",
+            "z"
+          ]
+        },
+        {
+          "completa": "mensagem",
+          "abreviada": "msg",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "completa_pecas": [
+            " mensagem"
+          ],
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1,
+          "abreviada_pecas": [
+            " msg"
+          ]
+        },
+        {
+          "completa": "hoje",
+          "abreviada": "hj",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "completa_pecas": [
+            " hoje"
+          ],
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1,
+          "abreviada_pecas": [
+            " hj"
+          ]
+        },
+        {
+          "completa": "depois",
+          "abreviada": "dps",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "completa_pecas": [
+            " depois"
+          ],
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 2,
+          "abreviada_pecas": [
+            " d",
+            "ps"
+          ]
+        },
+        {
+          "completa": "comigo",
+          "abreviada": "cmg",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "completa_pecas": [
+            " comigo"
+          ],
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 2,
+          "abreviada_pecas": [
+            " cm",
+            "g"
+          ]
+        },
+        {
+          "completa": "mesmo",
+          "abreviada": "msm",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "completa_pecas": [
+            " mesmo"
+          ],
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 1,
+          "abreviada_pecas": [
+            " msm"
+          ]
+        },
+        {
+          "completa": "qualquer",
+          "abreviada": "qlq",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "completa_pecas": [
+            " qualquer"
+          ],
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 3,
+          "abreviada_pecas": [
+            " q",
+            "l",
+            "q"
+          ]
+        },
+        {
+          "completa": "valeu",
+          "abreviada": "vlw",
+          "completa_isolada": 2,
+          "completa_com_espaco": 2,
+          "completa_pecas": [
+            " vale",
+            "u"
+          ],
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 2,
+          "abreviada_pecas": [
+            " vl",
+            "w"
+          ]
+        },
+        {
+          "completa": "abraços",
+          "abreviada": "abs",
+          "completa_isolada": 2,
+          "completa_com_espaco": 2,
+          "completa_pecas": [
+            " abra",
+            "ços"
+          ],
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1,
+          "abreviada_pecas": [
+            " abs"
+          ]
+        }
+      ],
+      "status": "medido"
+    },
+    {
+      "id": "gpt-4",
+      "rotulo": "GPT-4 / GPT-3.5",
+      "medicao": {
+        "somas": {
+          "pt_coloquial": {
+            "instrucao": 746,
+            "completo": 1346,
+            "caracteres": 4553
+          },
+          "pt_abreviado": {
+            "instrucao": 744,
+            "completo": 1344,
+            "caracteres": 4401
+          }
+        },
+        "reducao_completo": 0.0014858841010401136,
+        "reducao_instrucao": 0.002680965147453085,
+        "reducao_caracteres": 0.03338458159455304,
+        "itens": [
+          {
+            "id": "resumo-chamados",
+            "pt_coloquial": {
+              "instrucao": 79,
+              "completo": 153,
+              "caracteres": 502
+            },
+            "pt_abreviado": {
+              "instrucao": 79,
+              "completo": 153,
+              "caracteres": 486
+            }
+          },
+          {
+            "id": "resumo-ata",
+            "pt_coloquial": {
+              "instrucao": 71,
+              "completo": 143,
+              "caracteres": 478
+            },
+            "pt_abreviado": {
+              "instrucao": 71,
+              "completo": 143,
+              "caracteres": 461
+            }
+          },
+          {
+            "id": "extrair-chamado",
+            "pt_coloquial": {
+              "instrucao": 59,
+              "completo": 110,
+              "caracteres": 390
+            },
+            "pt_abreviado": {
+              "instrucao": 59,
+              "completo": 110,
+              "caracteres": 375
+            }
+          },
+          {
+            "id": "extrair-cobranca",
+            "pt_coloquial": {
+              "instrucao": 56,
+              "completo": 113,
+              "caracteres": 367
+            },
+            "pt_abreviado": {
+              "instrucao": 56,
+              "completo": 113,
+              "caracteres": 353
+            }
+          },
+          {
+            "id": "classificar-avaliacoes",
+            "pt_coloquial": {
+              "instrucao": 45,
+              "completo": 93,
+              "caracteres": 304
+            },
+            "pt_abreviado": {
+              "instrucao": 45,
+              "completo": 93,
+              "caracteres": 296
+            }
+          },
+          {
+            "id": "classificar-incidentes",
+            "pt_coloquial": {
+              "instrucao": 82,
+              "completo": 125,
+              "caracteres": 444
+            },
+            "pt_abreviado": {
+              "instrucao": 82,
+              "completo": 125,
+              "caracteres": 430
+            }
+          },
+          {
+            "id": "codigo-media-movel",
+            "pt_coloquial": {
+              "instrucao": 59,
+              "completo": 84,
+              "caracteres": 297
+            },
+            "pt_abreviado": {
+              "instrucao": 58,
+              "completo": 83,
+              "caracteres": 280
+            }
+          },
+          {
+            "id": "codigo-validar-cpf",
+            "pt_coloquial": {
+              "instrucao": 60,
+              "completo": 86,
+              "caracteres": 318
+            },
+            "pt_abreviado": {
+              "instrucao": 61,
+              "completo": 87,
+              "caracteres": 308
+            }
+          },
+          {
+            "id": "escolher-fornecedor",
+            "pt_coloquial": {
+              "instrucao": 62,
+              "completo": 133,
+              "caracteres": 413
+            },
+            "pt_abreviado": {
+              "instrucao": 61,
+              "completo": 132,
+              "caracteres": 398
+            }
+          },
+          {
+            "id": "verificar-prazo",
+            "pt_coloquial": {
+              "instrucao": 56,
+              "completo": 101,
+              "caracteres": 342
+            },
+            "pt_abreviado": {
+              "instrucao": 56,
+              "completo": 101,
+              "caracteres": 334
+            }
+          },
+          {
+            "id": "qa-abertura",
+            "pt_coloquial": {
+              "instrucao": 59,
+              "completo": 98,
+              "caracteres": 312
+            },
+            "pt_abreviado": {
+              "instrucao": 58,
+              "completo": 97,
+              "caracteres": 297
+            }
+          },
+          {
+            "id": "qa-tarifa",
+            "pt_coloquial": {
+              "instrucao": 58,
+              "completo": 107,
+              "caracteres": 386
+            },
+            "pt_abreviado": {
+              "instrucao": 58,
+              "completo": 107,
+              "caracteres": 383
+            }
+          }
+        ]
+      },
+      "lexico": [
+        {
+          "completa": "você",
+          "abreviada": "vc",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "completa_pecas": [
+            " você"
+          ],
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1,
+          "abreviada_pecas": [
+            " vc"
+          ]
+        },
+        {
+          "completa": "vocês",
+          "abreviada": "vcs",
+          "completa_isolada": 3,
+          "completa_com_espaco": 2,
+          "completa_pecas": [
+            " você",
+            "s"
+          ],
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 2,
+          "abreviada_pecas": [
+            " v",
+            "cs"
+          ]
+        },
+        {
+          "completa": "quando",
+          "abreviada": "qd",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "completa_pecas": [
+            " quando"
+          ],
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 2,
+          "abreviada_pecas": [
+            " q",
+            "d"
+          ]
+        },
+        {
+          "completa": "que",
+          "abreviada": "q",
+          "completa_isolada": 1,
+          "completa_com_espaco": 1,
+          "completa_pecas": [
+            " que"
+          ],
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1,
+          "abreviada_pecas": [
+            " q"
+          ]
+        },
+        {
+          "completa": "porque",
+          "abreviada": "pq",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "completa_pecas": [
+            " porque"
+          ],
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1,
+          "abreviada_pecas": [
+            " pq"
+          ]
+        },
+        {
+          "completa": "por favor",
+          "abreviada": "pfv",
+          "completa_isolada": 2,
+          "completa_com_espaco": 2,
+          "completa_pecas": [
+            " por",
+            " favor"
+          ],
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 2,
+          "abreviada_pecas": [
+            " pf",
+            "v"
+          ]
+        },
+        {
+          "completa": "obrigado",
+          "abreviada": "obg",
+          "completa_isolada": 3,
+          "completa_com_espaco": 2,
+          "completa_pecas": [
+            " obrig",
+            "ado"
+          ],
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 2,
+          "abreviada_pecas": [
+            " ob",
+            "g"
+          ]
+        },
+        {
+          "completa": "também",
+          "abreviada": "tb",
+          "completa_isolada": 3,
+          "completa_com_espaco": 1,
+          "completa_pecas": [
+            " também"
+          ],
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1,
+          "abreviada_pecas": [
+            " tb"
+          ]
+        },
+        {
+          "completa": "tudo",
+          "abreviada": "td",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "completa_pecas": [
+            " tudo"
+          ],
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1,
+          "abreviada_pecas": [
+            " td"
+          ]
+        },
+        {
+          "completa": "para",
+          "abreviada": "pra",
+          "completa_isolada": 1,
+          "completa_com_espaco": 1,
+          "completa_pecas": [
+            " para"
+          ],
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1,
+          "abreviada_pecas": [
+            " pra"
+          ]
+        },
+        {
+          "completa": "não",
+          "abreviada": "n",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "completa_pecas": [
+            " não"
+          ],
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1,
+          "abreviada_pecas": [
+            " n"
+          ]
+        },
+        {
+          "completa": "beleza",
+          "abreviada": "blz",
+          "completa_isolada": 3,
+          "completa_com_espaco": 2,
+          "completa_pecas": [
+            " bele",
+            "za"
+          ],
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 2,
+          "abreviada_pecas": [
+            " bl",
+            "z"
+          ]
+        },
+        {
+          "completa": "mensagem",
+          "abreviada": "msg",
+          "completa_isolada": 1,
+          "completa_com_espaco": 1,
+          "completa_pecas": [
+            " mensagem"
+          ],
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1,
+          "abreviada_pecas": [
+            " msg"
+          ]
+        },
+        {
+          "completa": "hoje",
+          "abreviada": "hj",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "completa_pecas": [
+            " hoje"
+          ],
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 1,
+          "abreviada_pecas": [
+            " hj"
+          ]
+        },
+        {
+          "completa": "depois",
+          "abreviada": "dps",
+          "completa_isolada": 3,
+          "completa_com_espaco": 1,
+          "completa_pecas": [
+            " depois"
+          ],
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 1,
+          "abreviada_pecas": [
+            " dps"
+          ]
+        },
+        {
+          "completa": "comigo",
+          "abreviada": "cmg",
+          "completa_isolada": 2,
+          "completa_com_espaco": 2,
+          "completa_pecas": [
+            " com",
+            "igo"
+          ],
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 2,
+          "abreviada_pecas": [
+            " cm",
+            "g"
+          ]
+        },
+        {
+          "completa": "mesmo",
+          "abreviada": "msm",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "completa_pecas": [
+            " mesmo"
+          ],
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 1,
+          "abreviada_pecas": [
+            " msm"
+          ]
+        },
+        {
+          "completa": "qualquer",
+          "abreviada": "qlq",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "completa_pecas": [
+            " qualquer"
+          ],
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 2,
+          "abreviada_pecas": [
+            " ql",
+            "q"
+          ]
+        },
+        {
+          "completa": "valeu",
+          "abreviada": "vlw",
+          "completa_isolada": 2,
+          "completa_com_espaco": 2,
+          "completa_pecas": [
+            " vale",
+            "u"
+          ],
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 2,
+          "abreviada_pecas": [
+            " vl",
+            "w"
+          ]
+        },
+        {
+          "completa": "abraços",
+          "abreviada": "abs",
+          "completa_isolada": 2,
+          "completa_com_espaco": 3,
+          "completa_pecas": [
+            " ab",
+            "ra",
+            "ços"
+          ],
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1,
+          "abreviada_pecas": [
+            " abs"
+          ]
+        }
+      ],
+      "status": "medido"
+    },
+    {
+      "id": "gpt-oss",
+      "rotulo": "GPT-OSS",
+      "status": "nao-medido",
+      "erro": "falha ao carregar (RuntimeError)"
+    },
+    {
+      "id": "llama-3",
+      "rotulo": "Llama 3.2",
+      "medicao": {
+        "somas": {
+          "pt_coloquial": {
+            "instrucao": 745,
+            "completo": 1345,
+            "caracteres": 4553
+          },
+          "pt_abreviado": {
+            "instrucao": 743,
+            "completo": 1343,
+            "caracteres": 4401
+          }
+        },
+        "reducao_completo": 0.0014869888475836923,
+        "reducao_instrucao": 0.0026845637583892135,
+        "reducao_caracteres": 0.03338458159455304,
+        "itens": [
+          {
+            "id": "resumo-chamados",
+            "pt_coloquial": {
+              "instrucao": 79,
+              "completo": 153,
+              "caracteres": 502
+            },
+            "pt_abreviado": {
+              "instrucao": 79,
+              "completo": 153,
+              "caracteres": 486
+            }
+          },
+          {
+            "id": "resumo-ata",
+            "pt_coloquial": {
+              "instrucao": 71,
+              "completo": 143,
+              "caracteres": 478
+            },
+            "pt_abreviado": {
+              "instrucao": 71,
+              "completo": 143,
+              "caracteres": 461
+            }
+          },
+          {
+            "id": "extrair-chamado",
+            "pt_coloquial": {
+              "instrucao": 59,
+              "completo": 110,
+              "caracteres": 390
+            },
+            "pt_abreviado": {
+              "instrucao": 59,
+              "completo": 110,
+              "caracteres": 375
+            }
+          },
+          {
+            "id": "extrair-cobranca",
+            "pt_coloquial": {
+              "instrucao": 56,
+              "completo": 113,
+              "caracteres": 367
+            },
+            "pt_abreviado": {
+              "instrucao": 56,
+              "completo": 113,
+              "caracteres": 353
+            }
+          },
+          {
+            "id": "classificar-avaliacoes",
+            "pt_coloquial": {
+              "instrucao": 45,
+              "completo": 93,
+              "caracteres": 304
+            },
+            "pt_abreviado": {
+              "instrucao": 45,
+              "completo": 93,
+              "caracteres": 296
+            }
+          },
+          {
+            "id": "classificar-incidentes",
+            "pt_coloquial": {
+              "instrucao": 82,
+              "completo": 125,
+              "caracteres": 444
+            },
+            "pt_abreviado": {
+              "instrucao": 82,
+              "completo": 125,
+              "caracteres": 430
+            }
+          },
+          {
+            "id": "codigo-media-movel",
+            "pt_coloquial": {
+              "instrucao": 59,
+              "completo": 84,
+              "caracteres": 297
+            },
+            "pt_abreviado": {
+              "instrucao": 58,
+              "completo": 83,
+              "caracteres": 280
+            }
+          },
+          {
+            "id": "codigo-validar-cpf",
+            "pt_coloquial": {
+              "instrucao": 59,
+              "completo": 85,
+              "caracteres": 318
+            },
+            "pt_abreviado": {
+              "instrucao": 60,
+              "completo": 86,
+              "caracteres": 308
+            }
+          },
+          {
+            "id": "escolher-fornecedor",
+            "pt_coloquial": {
+              "instrucao": 62,
+              "completo": 133,
+              "caracteres": 413
+            },
+            "pt_abreviado": {
+              "instrucao": 61,
+              "completo": 132,
+              "caracteres": 398
+            }
+          },
+          {
+            "id": "verificar-prazo",
+            "pt_coloquial": {
+              "instrucao": 56,
+              "completo": 101,
+              "caracteres": 342
+            },
+            "pt_abreviado": {
+              "instrucao": 56,
+              "completo": 101,
+              "caracteres": 334
+            }
+          },
+          {
+            "id": "qa-abertura",
+            "pt_coloquial": {
+              "instrucao": 59,
+              "completo": 98,
+              "caracteres": 312
+            },
+            "pt_abreviado": {
+              "instrucao": 58,
+              "completo": 97,
+              "caracteres": 297
+            }
+          },
+          {
+            "id": "qa-tarifa",
+            "pt_coloquial": {
+              "instrucao": 58,
+              "completo": 107,
+              "caracteres": 386
+            },
+            "pt_abreviado": {
+              "instrucao": 58,
+              "completo": 107,
+              "caracteres": 383
+            }
+          }
+        ]
+      },
+      "lexico": [
+        {
+          "completa": "você",
+          "abreviada": "vc",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1
+        },
+        {
+          "completa": "vocês",
+          "abreviada": "vcs",
+          "completa_isolada": 3,
+          "completa_com_espaco": 2,
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 2
+        },
+        {
+          "completa": "quando",
+          "abreviada": "qd",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 2
+        },
+        {
+          "completa": "que",
+          "abreviada": "q",
+          "completa_isolada": 1,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1
+        },
+        {
+          "completa": "porque",
+          "abreviada": "pq",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1
+        },
+        {
+          "completa": "por favor",
+          "abreviada": "pfv",
+          "completa_isolada": 2,
+          "completa_com_espaco": 2,
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 2
+        },
+        {
+          "completa": "obrigado",
+          "abreviada": "obg",
+          "completa_isolada": 3,
+          "completa_com_espaco": 2,
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 2
+        },
+        {
+          "completa": "também",
+          "abreviada": "tb",
+          "completa_isolada": 3,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1
+        },
+        {
+          "completa": "tudo",
+          "abreviada": "td",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1
+        },
+        {
+          "completa": "para",
+          "abreviada": "pra",
+          "completa_isolada": 1,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1
+        },
+        {
+          "completa": "não",
+          "abreviada": "n",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1
+        },
+        {
+          "completa": "beleza",
+          "abreviada": "blz",
+          "completa_isolada": 3,
+          "completa_com_espaco": 2,
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 2
+        },
+        {
+          "completa": "mensagem",
+          "abreviada": "msg",
+          "completa_isolada": 1,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1
+        },
+        {
+          "completa": "hoje",
+          "abreviada": "hj",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 1
+        },
+        {
+          "completa": "depois",
+          "abreviada": "dps",
+          "completa_isolada": 3,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 1
+        },
+        {
+          "completa": "comigo",
+          "abreviada": "cmg",
+          "completa_isolada": 2,
+          "completa_com_espaco": 2,
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 2
+        },
+        {
+          "completa": "mesmo",
+          "abreviada": "msm",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 1
+        },
+        {
+          "completa": "qualquer",
+          "abreviada": "qlq",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 2
+        },
+        {
+          "completa": "valeu",
+          "abreviada": "vlw",
+          "completa_isolada": 2,
+          "completa_com_espaco": 2,
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 2
+        },
+        {
+          "completa": "abraços",
+          "abreviada": "abs",
+          "completa_isolada": 2,
+          "completa_com_espaco": 3,
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1
+        }
+      ],
+      "status": "medido"
+    },
+    {
+      "id": "llama-4",
+      "rotulo": "Llama 4",
+      "medicao": {
+        "somas": {
+          "pt_coloquial": {
+            "instrucao": 633,
+            "completo": 1156,
+            "caracteres": 4553
+          },
+          "pt_abreviado": {
+            "instrucao": 633,
+            "completo": 1156,
+            "caracteres": 4401
+          }
+        },
+        "reducao_completo": 0.0,
+        "reducao_instrucao": 0.0,
+        "reducao_caracteres": 0.03338458159455304,
+        "itens": [
+          {
+            "id": "resumo-chamados",
+            "pt_coloquial": {
+              "instrucao": 65,
+              "completo": 129,
+              "caracteres": 502
+            },
+            "pt_abreviado": {
+              "instrucao": 65,
+              "completo": 129,
+              "caracteres": 486
+            }
+          },
+          {
+            "id": "resumo-ata",
+            "pt_coloquial": {
+              "instrucao": 59,
+              "completo": 118,
+              "caracteres": 478
+            },
+            "pt_abreviado": {
+              "instrucao": 59,
+              "completo": 118,
+              "caracteres": 461
+            }
+          },
+          {
+            "id": "extrair-chamado",
+            "pt_coloquial": {
+              "instrucao": 50,
+              "completo": 94,
+              "caracteres": 390
+            },
+            "pt_abreviado": {
+              "instrucao": 50,
+              "completo": 94,
+              "caracteres": 375
+            }
+          },
+          {
+            "id": "extrair-cobranca",
+            "pt_coloquial": {
+              "instrucao": 52,
+              "completo": 102,
+              "caracteres": 367
+            },
+            "pt_abreviado": {
+              "instrucao": 52,
+              "completo": 102,
+              "caracteres": 353
+            }
+          },
+          {
+            "id": "classificar-avaliacoes",
+            "pt_coloquial": {
+              "instrucao": 41,
+              "completo": 82,
+              "caracteres": 304
+            },
+            "pt_abreviado": {
+              "instrucao": 41,
+              "completo": 82,
+              "caracteres": 296
+            }
+          },
+          {
+            "id": "classificar-incidentes",
+            "pt_coloquial": {
+              "instrucao": 72,
+              "completo": 110,
+              "caracteres": 444
+            },
+            "pt_abreviado": {
+              "instrucao": 72,
+              "completo": 110,
+              "caracteres": 430
+            }
+          },
+          {
+            "id": "codigo-media-movel",
+            "pt_coloquial": {
+              "instrucao": 51,
+              "completo": 74,
+              "caracteres": 297
+            },
+            "pt_abreviado": {
+              "instrucao": 51,
+              "completo": 74,
+              "caracteres": 280
+            }
+          },
+          {
+            "id": "codigo-validar-cpf",
+            "pt_coloquial": {
+              "instrucao": 52,
+              "completo": 74,
+              "caracteres": 318
+            },
+            "pt_abreviado": {
+              "instrucao": 52,
+              "completo": 74,
+              "caracteres": 308
+            }
+          },
+          {
+            "id": "escolher-fornecedor",
+            "pt_coloquial": {
+              "instrucao": 53,
+              "completo": 122,
+              "caracteres": 413
+            },
+            "pt_abreviado": {
+              "instrucao": 53,
+              "completo": 122,
+              "caracteres": 398
+            }
+          },
+          {
+            "id": "verificar-prazo",
+            "pt_coloquial": {
+              "instrucao": 45,
+              "completo": 82,
+              "caracteres": 342
+            },
+            "pt_abreviado": {
+              "instrucao": 45,
+              "completo": 82,
+              "caracteres": 334
+            }
+          },
+          {
+            "id": "qa-abertura",
+            "pt_coloquial": {
+              "instrucao": 46,
+              "completo": 80,
+              "caracteres": 312
+            },
+            "pt_abreviado": {
+              "instrucao": 46,
+              "completo": 80,
+              "caracteres": 297
+            }
+          },
+          {
+            "id": "qa-tarifa",
+            "pt_coloquial": {
+              "instrucao": 47,
+              "completo": 89,
+              "caracteres": 386
+            },
+            "pt_abreviado": {
+              "instrucao": 47,
+              "completo": 89,
+              "caracteres": 383
+            }
+          }
+        ]
+      },
+      "lexico": [
+        {
+          "completa": "você",
+          "abreviada": "vc",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1
+        },
+        {
+          "completa": "vocês",
+          "abreviada": "vcs",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 2
+        },
+        {
+          "completa": "quando",
+          "abreviada": "qd",
+          "completa_isolada": 1,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 2
+        },
+        {
+          "completa": "que",
+          "abreviada": "q",
+          "completa_isolada": 1,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1
+        },
+        {
+          "completa": "porque",
+          "abreviada": "pq",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1
+        },
+        {
+          "completa": "por favor",
+          "abreviada": "pfv",
+          "completa_isolada": 2,
+          "completa_com_espaco": 2,
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 2
+        },
+        {
+          "completa": "obrigado",
+          "abreviada": "obg",
+          "completa_isolada": 3,
+          "completa_com_espaco": 2,
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 2
+        },
+        {
+          "completa": "também",
+          "abreviada": "tb",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1
+        },
+        {
+          "completa": "tudo",
+          "abreviada": "td",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1
+        },
+        {
+          "completa": "para",
+          "abreviada": "pra",
+          "completa_isolada": 1,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1
+        },
+        {
+          "completa": "não",
+          "abreviada": "n",
+          "completa_isolada": 1,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1
+        },
+        {
+          "completa": "beleza",
+          "abreviada": "blz",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 2
+        },
+        {
+          "completa": "mensagem",
+          "abreviada": "msg",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1
+        },
+        {
+          "completa": "hoje",
+          "abreviada": "hj",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1
+        },
+        {
+          "completa": "depois",
+          "abreviada": "dps",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 1
+        },
+        {
+          "completa": "comigo",
+          "abreviada": "cmg",
+          "completa_isolada": 2,
+          "completa_com_espaco": 2,
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 2
+        },
+        {
+          "completa": "mesmo",
+          "abreviada": "msm",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 2
+        },
+        {
+          "completa": "qualquer",
+          "abreviada": "qlq",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 2
+        },
+        {
+          "completa": "valeu",
+          "abreviada": "vlw",
+          "completa_isolada": 2,
+          "completa_com_espaco": 2,
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 2
+        },
+        {
+          "completa": "abraços",
+          "abreviada": "abs",
+          "completa_isolada": 2,
+          "completa_com_espaco": 2,
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1
+        }
+      ],
+      "status": "medido"
+    },
+    {
+      "id": "gemma-3",
+      "rotulo": "Gemma 3",
+      "medicao": {
+        "somas": {
+          "pt_coloquial": {
+            "instrucao": 637,
+            "completo": 1228,
+            "caracteres": 4553
+          },
+          "pt_abreviado": {
+            "instrucao": 643,
+            "completo": 1234,
+            "caracteres": 4401
+          }
+        },
+        "reducao_completo": -0.004885993485342022,
+        "reducao_instrucao": -0.009419152276295195,
+        "reducao_caracteres": 0.03338458159455304,
+        "itens": [
+          {
+            "id": "resumo-chamados",
+            "pt_coloquial": {
+              "instrucao": 64,
+              "completo": 139,
+              "caracteres": 502
+            },
+            "pt_abreviado": {
+              "instrucao": 64,
+              "completo": 139,
+              "caracteres": 486
+            }
+          },
+          {
+            "id": "resumo-ata",
+            "pt_coloquial": {
+              "instrucao": 59,
+              "completo": 124,
+              "caracteres": 478
+            },
+            "pt_abreviado": {
+              "instrucao": 59,
+              "completo": 124,
+              "caracteres": 461
+            }
+          },
+          {
+            "id": "extrair-chamado",
+            "pt_coloquial": {
+              "instrucao": 49,
+              "completo": 100,
+              "caracteres": 390
+            },
+            "pt_abreviado": {
+              "instrucao": 51,
+              "completo": 102,
+              "caracteres": 375
+            }
+          },
+          {
+            "id": "extrair-cobranca",
+            "pt_coloquial": {
+              "instrucao": 52,
+              "completo": 115,
+              "caracteres": 367
+            },
+            "pt_abreviado": {
+              "instrucao": 52,
+              "completo": 115,
+              "caracteres": 353
+            }
+          },
+          {
+            "id": "classificar-avaliacoes",
+            "pt_coloquial": {
+              "instrucao": 41,
+              "completo": 83,
+              "caracteres": 304
+            },
+            "pt_abreviado": {
+              "instrucao": 41,
+              "completo": 83,
+              "caracteres": 296
+            }
+          },
+          {
+            "id": "classificar-incidentes",
+            "pt_coloquial": {
+              "instrucao": 73,
+              "completo": 114,
+              "caracteres": 444
+            },
+            "pt_abreviado": {
+              "instrucao": 74,
+              "completo": 115,
+              "caracteres": 430
+            }
+          },
+          {
+            "id": "codigo-media-movel",
+            "pt_coloquial": {
+              "instrucao": 55,
+              "completo": 81,
+              "caracteres": 297
+            },
+            "pt_abreviado": {
+              "instrucao": 56,
+              "completo": 82,
+              "caracteres": 280
+            }
+          },
+          {
+            "id": "codigo-validar-cpf",
+            "pt_coloquial": {
+              "instrucao": 53,
+              "completo": 77,
+              "caracteres": 318
+            },
+            "pt_abreviado": {
+              "instrucao": 53,
+              "completo": 77,
+              "caracteres": 308
+            }
+          },
+          {
+            "id": "escolher-fornecedor",
+            "pt_coloquial": {
+              "instrucao": 53,
+              "completo": 131,
+              "caracteres": 413
+            },
+            "pt_abreviado": {
+              "instrucao": 54,
+              "completo": 132,
+              "caracteres": 398
+            }
+          },
+          {
+            "id": "verificar-prazo",
+            "pt_coloquial": {
+              "instrucao": 45,
+              "completo": 87,
+              "caracteres": 342
+            },
+            "pt_abreviado": {
+              "instrucao": 45,
+              "completo": 87,
+              "caracteres": 334
+            }
+          },
+          {
+            "id": "qa-abertura",
+            "pt_coloquial": {
+              "instrucao": 46,
+              "completo": 83,
+              "caracteres": 312
+            },
+            "pt_abreviado": {
+              "instrucao": 47,
+              "completo": 84,
+              "caracteres": 297
+            }
+          },
+          {
+            "id": "qa-tarifa",
+            "pt_coloquial": {
+              "instrucao": 47,
+              "completo": 94,
+              "caracteres": 386
+            },
+            "pt_abreviado": {
+              "instrucao": 47,
+              "completo": 94,
+              "caracteres": 383
+            }
+          }
+        ]
+      },
+      "lexico": [
+        {
+          "completa": "você",
+          "abreviada": "vc",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1
+        },
+        {
+          "completa": "vocês",
+          "abreviada": "vcs",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 2
+        },
+        {
+          "completa": "quando",
+          "abreviada": "qd",
+          "completa_isolada": 1,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 2
+        },
+        {
+          "completa": "que",
+          "abreviada": "q",
+          "completa_isolada": 1,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1
+        },
+        {
+          "completa": "porque",
+          "abreviada": "pq",
+          "completa_isolada": 1,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1
+        },
+        {
+          "completa": "por favor",
+          "abreviada": "pfv",
+          "completa_isolada": 2,
+          "completa_com_espaco": 2,
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 2
+        },
+        {
+          "completa": "obrigado",
+          "abreviada": "obg",
+          "completa_isolada": 3,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 2
+        },
+        {
+          "completa": "também",
+          "abreviada": "tb",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1
+        },
+        {
+          "completa": "tudo",
+          "abreviada": "td",
+          "completa_isolada": 1,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1
+        },
+        {
+          "completa": "para",
+          "abreviada": "pra",
+          "completa_isolada": 1,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1
+        },
+        {
+          "completa": "não",
+          "abreviada": "n",
+          "completa_isolada": 1,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1
+        },
+        {
+          "completa": "beleza",
+          "abreviada": "blz",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 2
+        },
+        {
+          "completa": "mensagem",
+          "abreviada": "msg",
+          "completa_isolada": 1,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1
+        },
+        {
+          "completa": "hoje",
+          "abreviada": "hj",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1
+        },
+        {
+          "completa": "depois",
+          "abreviada": "dps",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 2
+        },
+        {
+          "completa": "comigo",
+          "abreviada": "cmg",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 2
+        },
+        {
+          "completa": "mesmo",
+          "abreviada": "msm",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 2
+        },
+        {
+          "completa": "qualquer",
+          "abreviada": "qlq",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 3
+        },
+        {
+          "completa": "valeu",
+          "abreviada": "vlw",
+          "completa_isolada": 2,
+          "completa_com_espaco": 2,
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 2
+        },
+        {
+          "completa": "abraços",
+          "abreviada": "abs",
+          "completa_isolada": 2,
+          "completa_com_espaco": 2,
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1
+        }
+      ],
+      "status": "medido"
+    },
+    {
+      "id": "qwen-3",
+      "rotulo": "Qwen 3",
+      "medicao": {
+        "somas": {
+          "pt_coloquial": {
+            "instrucao": 749,
+            "completo": 1372,
+            "caracteres": 4553
+          },
+          "pt_abreviado": {
+            "instrucao": 747,
+            "completo": 1370,
+            "caracteres": 4401
+          }
+        },
+        "reducao_completo": 0.001457725947521915,
+        "reducao_instrucao": 0.002670226969292422,
+        "reducao_caracteres": 0.03338458159455304,
+        "itens": [
+          {
+            "id": "resumo-chamados",
+            "pt_coloquial": {
+              "instrucao": 80,
+              "completo": 158,
+              "caracteres": 502
+            },
+            "pt_abreviado": {
+              "instrucao": 80,
+              "completo": 158,
+              "caracteres": 486
+            }
+          },
+          {
+            "id": "resumo-ata",
+            "pt_coloquial": {
+              "instrucao": 72,
+              "completo": 146,
+              "caracteres": 478
+            },
+            "pt_abreviado": {
+              "instrucao": 72,
+              "completo": 146,
+              "caracteres": 461
+            }
+          },
+          {
+            "id": "extrair-chamado",
+            "pt_coloquial": {
+              "instrucao": 59,
+              "completo": 113,
+              "caracteres": 390
+            },
+            "pt_abreviado": {
+              "instrucao": 59,
+              "completo": 113,
+              "caracteres": 375
+            }
+          },
+          {
+            "id": "extrair-cobranca",
+            "pt_coloquial": {
+              "instrucao": 56,
+              "completo": 122,
+              "caracteres": 367
+            },
+            "pt_abreviado": {
+              "instrucao": 56,
+              "completo": 122,
+              "caracteres": 353
+            }
+          },
+          {
+            "id": "classificar-avaliacoes",
+            "pt_coloquial": {
+              "instrucao": 45,
+              "completo": 91,
+              "caracteres": 304
+            },
+            "pt_abreviado": {
+              "instrucao": 45,
+              "completo": 91,
+              "caracteres": 296
+            }
+          },
+          {
+            "id": "classificar-incidentes",
+            "pt_coloquial": {
+              "instrucao": 82,
+              "completo": 125,
+              "caracteres": 444
+            },
+            "pt_abreviado": {
+              "instrucao": 82,
+              "completo": 125,
+              "caracteres": 430
+            }
+          },
+          {
+            "id": "codigo-media-movel",
+            "pt_coloquial": {
+              "instrucao": 59,
+              "completo": 83,
+              "caracteres": 297
+            },
+            "pt_abreviado": {
+              "instrucao": 58,
+              "completo": 82,
+              "caracteres": 280
+            }
+          },
+          {
+            "id": "codigo-validar-cpf",
+            "pt_coloquial": {
+              "instrucao": 60,
+              "completo": 86,
+              "caracteres": 318
+            },
+            "pt_abreviado": {
+              "instrucao": 61,
+              "completo": 87,
+              "caracteres": 308
+            }
+          },
+          {
+            "id": "escolher-fornecedor",
+            "pt_coloquial": {
+              "instrucao": 62,
+              "completo": 138,
+              "caracteres": 413
+            },
+            "pt_abreviado": {
+              "instrucao": 61,
+              "completo": 137,
+              "caracteres": 398
+            }
+          },
+          {
+            "id": "verificar-prazo",
+            "pt_coloquial": {
+              "instrucao": 56,
+              "completo": 101,
+              "caracteres": 342
+            },
+            "pt_abreviado": {
+              "instrucao": 56,
+              "completo": 101,
+              "caracteres": 334
+            }
+          },
+          {
+            "id": "qa-abertura",
+            "pt_coloquial": {
+              "instrucao": 60,
+              "completo": 100,
+              "caracteres": 312
+            },
+            "pt_abreviado": {
+              "instrucao": 59,
+              "completo": 99,
+              "caracteres": 297
+            }
+          },
+          {
+            "id": "qa-tarifa",
+            "pt_coloquial": {
+              "instrucao": 58,
+              "completo": 109,
+              "caracteres": 386
+            },
+            "pt_abreviado": {
+              "instrucao": 58,
+              "completo": 109,
+              "caracteres": 383
+            }
+          }
+        ]
+      },
+      "lexico": [
+        {
+          "completa": "você",
+          "abreviada": "vc",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1
+        },
+        {
+          "completa": "vocês",
+          "abreviada": "vcs",
+          "completa_isolada": 3,
+          "completa_com_espaco": 2,
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 2
+        },
+        {
+          "completa": "quando",
+          "abreviada": "qd",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 2
+        },
+        {
+          "completa": "que",
+          "abreviada": "q",
+          "completa_isolada": 1,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1
+        },
+        {
+          "completa": "porque",
+          "abreviada": "pq",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1
+        },
+        {
+          "completa": "por favor",
+          "abreviada": "pfv",
+          "completa_isolada": 2,
+          "completa_com_espaco": 2,
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 2
+        },
+        {
+          "completa": "obrigado",
+          "abreviada": "obg",
+          "completa_isolada": 3,
+          "completa_com_espaco": 2,
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 2
+        },
+        {
+          "completa": "também",
+          "abreviada": "tb",
+          "completa_isolada": 3,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1
+        },
+        {
+          "completa": "tudo",
+          "abreviada": "td",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1
+        },
+        {
+          "completa": "para",
+          "abreviada": "pra",
+          "completa_isolada": 1,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1
+        },
+        {
+          "completa": "não",
+          "abreviada": "n",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1
+        },
+        {
+          "completa": "beleza",
+          "abreviada": "blz",
+          "completa_isolada": 3,
+          "completa_com_espaco": 2,
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 2
+        },
+        {
+          "completa": "mensagem",
+          "abreviada": "msg",
+          "completa_isolada": 1,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1
+        },
+        {
+          "completa": "hoje",
+          "abreviada": "hj",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 1
+        },
+        {
+          "completa": "depois",
+          "abreviada": "dps",
+          "completa_isolada": 3,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 1
+        },
+        {
+          "completa": "comigo",
+          "abreviada": "cmg",
+          "completa_isolada": 2,
+          "completa_com_espaco": 2,
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 2
+        },
+        {
+          "completa": "mesmo",
+          "abreviada": "msm",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 1
+        },
+        {
+          "completa": "qualquer",
+          "abreviada": "qlq",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 2
+        },
+        {
+          "completa": "valeu",
+          "abreviada": "vlw",
+          "completa_isolada": 2,
+          "completa_com_espaco": 2,
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 2
+        },
+        {
+          "completa": "abraços",
+          "abreviada": "abs",
+          "completa_isolada": 2,
+          "completa_com_espaco": 3,
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1
+        }
+      ],
+      "status": "medido"
+    },
+    {
+      "id": "deepseek-v3",
+      "rotulo": "DeepSeek V3",
+      "medicao": {
+        "somas": {
+          "pt_coloquial": {
+            "instrucao": 741,
+            "completo": 1361,
+            "caracteres": 4553
+          },
+          "pt_abreviado": {
+            "instrucao": 742,
+            "completo": 1362,
+            "caracteres": 4401
+          }
+        },
+        "reducao_completo": -0.0007347538574578039,
+        "reducao_instrucao": -0.0013495276653170407,
+        "reducao_caracteres": 0.03338458159455304,
+        "itens": [
+          {
+            "id": "resumo-chamados",
+            "pt_coloquial": {
+              "instrucao": 74,
+              "completo": 149,
+              "caracteres": 502
+            },
+            "pt_abreviado": {
+              "instrucao": 76,
+              "completo": 151,
+              "caracteres": 486
+            }
+          },
+          {
+            "id": "resumo-ata",
+            "pt_coloquial": {
+              "instrucao": 68,
+              "completo": 141,
+              "caracteres": 478
+            },
+            "pt_abreviado": {
+              "instrucao": 69,
+              "completo": 142,
+              "caracteres": 461
+            }
+          },
+          {
+            "id": "extrair-chamado",
+            "pt_coloquial": {
+              "instrucao": 60,
+              "completo": 114,
+              "caracteres": 390
+            },
+            "pt_abreviado": {
+              "instrucao": 60,
+              "completo": 114,
+              "caracteres": 375
+            }
+          },
+          {
+            "id": "extrair-cobranca",
+            "pt_coloquial": {
+              "instrucao": 56,
+              "completo": 114,
+              "caracteres": 367
+            },
+            "pt_abreviado": {
+              "instrucao": 58,
+              "completo": 116,
+              "caracteres": 353
+            }
+          },
+          {
+            "id": "classificar-avaliacoes",
+            "pt_coloquial": {
+              "instrucao": 42,
+              "completo": 90,
+              "caracteres": 304
+            },
+            "pt_abreviado": {
+              "instrucao": 43,
+              "completo": 91,
+              "caracteres": 296
+            }
+          },
+          {
+            "id": "classificar-incidentes",
+            "pt_coloquial": {
+              "instrucao": 85,
+              "completo": 128,
+              "caracteres": 444
+            },
+            "pt_abreviado": {
+              "instrucao": 83,
+              "completo": 126,
+              "caracteres": 430
+            }
+          },
+          {
+            "id": "codigo-media-movel",
+            "pt_coloquial": {
+              "instrucao": 62,
+              "completo": 86,
+              "caracteres": 297
+            },
+            "pt_abreviado": {
+              "instrucao": 61,
+              "completo": 85,
+              "caracteres": 280
+            }
+          },
+          {
+            "id": "codigo-validar-cpf",
+            "pt_coloquial": {
+              "instrucao": 61,
+              "completo": 88,
+              "caracteres": 318
+            },
+            "pt_abreviado": {
+              "instrucao": 61,
+              "completo": 88,
+              "caracteres": 308
+            }
+          },
+          {
+            "id": "escolher-fornecedor",
+            "pt_coloquial": {
+              "instrucao": 64,
+              "completo": 142,
+              "caracteres": 413
+            },
+            "pt_abreviado": {
+              "instrucao": 63,
+              "completo": 141,
+              "caracteres": 398
+            }
+          },
+          {
+            "id": "verificar-prazo",
+            "pt_coloquial": {
+              "instrucao": 55,
+              "completo": 105,
+              "caracteres": 342
+            },
+            "pt_abreviado": {
+              "instrucao": 56,
+              "completo": 106,
+              "caracteres": 334
+            }
+          },
+          {
+            "id": "qa-abertura",
+            "pt_coloquial": {
+              "instrucao": 58,
+              "completo": 99,
+              "caracteres": 312
+            },
+            "pt_abreviado": {
+              "instrucao": 56,
+              "completo": 97,
+              "caracteres": 297
+            }
+          },
+          {
+            "id": "qa-tarifa",
+            "pt_coloquial": {
+              "instrucao": 56,
+              "completo": 105,
+              "caracteres": 386
+            },
+            "pt_abreviado": {
+              "instrucao": 56,
+              "completo": 105,
+              "caracteres": 383
+            }
+          }
+        ]
+      },
+      "lexico": [
+        {
+          "completa": "você",
+          "abreviada": "vc",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 2
+        },
+        {
+          "completa": "vocês",
+          "abreviada": "vcs",
+          "completa_isolada": 2,
+          "completa_com_espaco": 2,
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 2
+        },
+        {
+          "completa": "quando",
+          "abreviada": "qd",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 2
+        },
+        {
+          "completa": "que",
+          "abreviada": "q",
+          "completa_isolada": 1,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1
+        },
+        {
+          "completa": "porque",
+          "abreviada": "pq",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1
+        },
+        {
+          "completa": "por favor",
+          "abreviada": "pfv",
+          "completa_isolada": 2,
+          "completa_com_espaco": 2,
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 2
+        },
+        {
+          "completa": "obrigado",
+          "abreviada": "obg",
+          "completa_isolada": 3,
+          "completa_com_espaco": 2,
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 2
+        },
+        {
+          "completa": "também",
+          "abreviada": "tb",
+          "completa_isolada": 3,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1
+        },
+        {
+          "completa": "tudo",
+          "abreviada": "td",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1
+        },
+        {
+          "completa": "para",
+          "abreviada": "pra",
+          "completa_isolada": 1,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1
+        },
+        {
+          "completa": "não",
+          "abreviada": "n",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1
+        },
+        {
+          "completa": "beleza",
+          "abreviada": "blz",
+          "completa_isolada": 2,
+          "completa_com_espaco": 2,
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 2
+        },
+        {
+          "completa": "mensagem",
+          "abreviada": "msg",
+          "completa_isolada": 2,
+          "completa_com_espaco": 2,
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1
+        },
+        {
+          "completa": "hoje",
+          "abreviada": "hj",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1
+        },
+        {
+          "completa": "depois",
+          "abreviada": "dps",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 1
+        },
+        {
+          "completa": "comigo",
+          "abreviada": "cmg",
+          "completa_isolada": 2,
+          "completa_com_espaco": 2,
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 2
+        },
+        {
+          "completa": "mesmo",
+          "abreviada": "msm",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 2
+        },
+        {
+          "completa": "qualquer",
+          "abreviada": "qlq",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 3
+        },
+        {
+          "completa": "valeu",
+          "abreviada": "vlw",
+          "completa_isolada": 2,
+          "completa_com_espaco": 2,
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 2
+        },
+        {
+          "completa": "abraços",
+          "abreviada": "abs",
+          "completa_isolada": 2,
+          "completa_com_espaco": 3,
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1
+        }
+      ],
+      "status": "medido"
+    },
+    {
+      "id": "mistral-nemo",
+      "rotulo": "Mistral Nemo",
+      "medicao": {
+        "somas": {
+          "pt_coloquial": {
+            "instrucao": 674,
+            "completo": 1277,
+            "caracteres": 4553
+          },
+          "pt_abreviado": {
+            "instrucao": 677,
+            "completo": 1280,
+            "caracteres": 4401
+          }
+        },
+        "reducao_completo": -0.002349256068911565,
+        "reducao_instrucao": -0.004451038575667754,
+        "reducao_caracteres": 0.03338458159455304,
+        "itens": [
+          {
+            "id": "resumo-chamados",
+            "pt_coloquial": {
+              "instrucao": 69,
+              "completo": 145,
+              "caracteres": 502
+            },
+            "pt_abreviado": {
+              "instrucao": 69,
+              "completo": 145,
+              "caracteres": 486
+            }
+          },
+          {
+            "id": "resumo-ata",
+            "pt_coloquial": {
+              "instrucao": 60,
+              "completo": 128,
+              "caracteres": 478
+            },
+            "pt_abreviado": {
+              "instrucao": 60,
+              "completo": 128,
+              "caracteres": 461
+            }
+          },
+          {
+            "id": "extrair-chamado",
+            "pt_coloquial": {
+              "instrucao": 52,
+              "completo": 105,
+              "caracteres": 390
+            },
+            "pt_abreviado": {
+              "instrucao": 53,
+              "completo": 106,
+              "caracteres": 375
+            }
+          },
+          {
+            "id": "extrair-cobranca",
+            "pt_coloquial": {
+              "instrucao": 52,
+              "completo": 116,
+              "caracteres": 367
+            },
+            "pt_abreviado": {
+              "instrucao": 52,
+              "completo": 116,
+              "caracteres": 353
+            }
+          },
+          {
+            "id": "classificar-avaliacoes",
+            "pt_coloquial": {
+              "instrucao": 42,
+              "completo": 84,
+              "caracteres": 304
+            },
+            "pt_abreviado": {
+              "instrucao": 42,
+              "completo": 84,
+              "caracteres": 296
+            }
+          },
+          {
+            "id": "classificar-incidentes",
+            "pt_coloquial": {
+              "instrucao": 75,
+              "completo": 117,
+              "caracteres": 444
+            },
+            "pt_abreviado": {
+              "instrucao": 76,
+              "completo": 118,
+              "caracteres": 430
+            }
+          },
+          {
+            "id": "codigo-media-movel",
+            "pt_coloquial": {
+              "instrucao": 60,
+              "completo": 84,
+              "caracteres": 297
+            },
+            "pt_abreviado": {
+              "instrucao": 60,
+              "completo": 84,
+              "caracteres": 280
+            }
+          },
+          {
+            "id": "codigo-validar-cpf",
+            "pt_coloquial": {
+              "instrucao": 57,
+              "completo": 81,
+              "caracteres": 318
+            },
+            "pt_abreviado": {
+              "instrucao": 58,
+              "completo": 82,
+              "caracteres": 308
+            }
+          },
+          {
+            "id": "escolher-fornecedor",
+            "pt_coloquial": {
+              "instrucao": 55,
+              "completo": 134,
+              "caracteres": 413
+            },
+            "pt_abreviado": {
+              "instrucao": 55,
+              "completo": 134,
+              "caracteres": 398
+            }
+          },
+          {
+            "id": "verificar-prazo",
+            "pt_coloquial": {
+              "instrucao": 48,
+              "completo": 89,
+              "caracteres": 342
+            },
+            "pt_abreviado": {
+              "instrucao": 48,
+              "completo": 89,
+              "caracteres": 334
+            }
+          },
+          {
+            "id": "qa-abertura",
+            "pt_coloquial": {
+              "instrucao": 52,
+              "completo": 92,
+              "caracteres": 312
+            },
+            "pt_abreviado": {
+              "instrucao": 52,
+              "completo": 92,
+              "caracteres": 297
+            }
+          },
+          {
+            "id": "qa-tarifa",
+            "pt_coloquial": {
+              "instrucao": 52,
+              "completo": 102,
+              "caracteres": 386
+            },
+            "pt_abreviado": {
+              "instrucao": 52,
+              "completo": 102,
+              "caracteres": 383
+            }
+          }
+        ]
+      },
+      "lexico": [
+        {
+          "completa": "você",
+          "abreviada": "vc",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1
+        },
+        {
+          "completa": "vocês",
+          "abreviada": "vcs",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 2
+        },
+        {
+          "completa": "quando",
+          "abreviada": "qd",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 2
+        },
+        {
+          "completa": "que",
+          "abreviada": "q",
+          "completa_isolada": 1,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1
+        },
+        {
+          "completa": "porque",
+          "abreviada": "pq",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 2
+        },
+        {
+          "completa": "por favor",
+          "abreviada": "pfv",
+          "completa_isolada": 2,
+          "completa_com_espaco": 2,
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 2
+        },
+        {
+          "completa": "obrigado",
+          "abreviada": "obg",
+          "completa_isolada": 3,
+          "completa_com_espaco": 2,
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 2
+        },
+        {
+          "completa": "também",
+          "abreviada": "tb",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1
+        },
+        {
+          "completa": "tudo",
+          "abreviada": "td",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1
+        },
+        {
+          "completa": "para",
+          "abreviada": "pra",
+          "completa_isolada": 1,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1
+        },
+        {
+          "completa": "não",
+          "abreviada": "n",
+          "completa_isolada": 1,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1
+        },
+        {
+          "completa": "beleza",
+          "abreviada": "blz",
+          "completa_isolada": 2,
+          "completa_com_espaco": 2,
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 2
+        },
+        {
+          "completa": "mensagem",
+          "abreviada": "msg",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1
+        },
+        {
+          "completa": "hoje",
+          "abreviada": "hj",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 1
+        },
+        {
+          "completa": "depois",
+          "abreviada": "dps",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 2
+        },
+        {
+          "completa": "comigo",
+          "abreviada": "cmg",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 2
+        },
+        {
+          "completa": "mesmo",
+          "abreviada": "msm",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 2
+        },
+        {
+          "completa": "qualquer",
+          "abreviada": "qlq",
+          "completa_isolada": 2,
+          "completa_com_espaco": 1,
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 3
+        },
+        {
+          "completa": "valeu",
+          "abreviada": "vlw",
+          "completa_isolada": 2,
+          "completa_com_espaco": 2,
+          "abreviada_isolada": 2,
+          "abreviada_com_espaco": 2
+        },
+        {
+          "completa": "abraços",
+          "abreviada": "abs",
+          "completa_isolada": 2,
+          "completa_com_espaco": 2,
+          "abreviada_isolada": 1,
+          "abreviada_com_espaco": 1
+        }
+      ],
+      "status": "medido"
+    }
+  ]
+}

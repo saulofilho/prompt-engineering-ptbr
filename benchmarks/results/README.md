@@ -12,6 +12,8 @@ Os arquivos `poc_v0_tokenizacao.md` e `poc_v0_tokenizacao.json` são gerados por
 
 `poc_v1_controlado.md` e `poc_v1_controlado.json` são gerados por `poc/05_controlado.py`.
 
+`poc_v3_abreviacoes.md` e `poc_v3_abreviacoes.json` são gerados por `poc/08_abreviacoes.py`.
+
 Rode o script para criar ou atualizar. Não edite os números à mão.
 
 ## Dois hashes para `pares_v0.json`

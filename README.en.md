@@ -79,7 +79,7 @@ Full text: [`HIPOTESES.md`](HIPOTESES.md), [`HIPOTESES-v1.md`](HIPOTESES-v1.md),
 | **H6** Controlled form | `pt_controlado` instruction tokens are **not** ≥15% below `pt_otimizado`. | Measured v1 |
 | **H7** Output format | Same question, answer in one of three formats (sentences, Mermaid, HTML); decided only with API `usage`. | No number yet |
 | **H8** Externalization & omission | People omit fewer required criteria under a closed checklist than in free writing. | Design only — no participant |
-| **H9** Abbreviations & tokens | Abbreviating common words (“vc”, “q”, “pfv”) in `pt_coloquial` does **not** cut full-prompt tokens by ≥2% on `o200k_base`. | Registered — no count yet |
+| **H9** Abbreviations & tokens | Abbreviating common words (“vc”, “q”, “pfv”) in `pt_coloquial` does **not** cut full-prompt tokens by ≥2% on `o200k_base`. | Measured v3: **−0.1%** — compatible |
 | **H10** Abbreviations & understanding | Abbreviated prompts do **not** score higher on the automatic rubric, nor need fewer reprompts. | Registered — no model call yet |
 
 ## Measured so far
@@ -92,6 +92,7 @@ in **this set** of twelve tasks:
 - **H3:** full-prompt token ratio `pt_paralelo` / `en` = **1.128** — compatible with H3. (Compare Petrov et al. 2023: ≈1.48 on `cl100k_base` over FLORES-200. Numbers do not transfer across corpora.)
 - **H5:** stripping diacritics changed tokens by **−2.5%** (i.e. it did not reach the 2% cut) — compatible with H5.
 - **H6:** the controlled instruction came out **5.5% larger** than the optimized one, with the same markers — compatible with H6.
+- **H9:** abbreviating ten common words (“vc”, “q”, “pfv”…) in the colloquial prompts saved **no tokens** (−0.1%, i.e. slightly more) — compatible with H9. In the lexicon, “qd” costs 2 tokens where “quando” costs 1, in all eight tokenizers measured.
 
 The quality/cost run ([`geracao_qualidade.md`](benchmarks/results/geracao_qualidade.md))
 is empty in the published execution: there was no API key, and the script writes

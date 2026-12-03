@@ -14,6 +14,8 @@
 
 `07_contar_tokens_gemini.py` conta a razão PT/EN do Gemini pelo `countTokens`, com a mecânica do `06`. Ignora chave exportada e pede sempre no prompt oculto.
 
+`08_abreviacoes.py` monta o braço `pt_abreviado` da v3 com o mapa registrado e conta a H9 e o léxico de abreviações. `--checar` só mostra e valida o braço, sem contar.
+
 Não há notebook nesta versão. O script roda igual em CI e não depende de célula executada à mão. Um notebook, se entrar depois, deve chamar este arquivo em vez de copiar a contagem.
 
 ```bash
