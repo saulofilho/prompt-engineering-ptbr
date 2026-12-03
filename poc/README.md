@@ -16,6 +16,8 @@
 
 `08_abreviacoes.py` monta o braço `pt_abreviado` da v3 com o mapa registrado e conta a H9 e o léxico de abreviações. `--checar` só mostra e valida o braço, sem contar.
 
+`09_compreensao_abreviacoes.py` decide a H10: gera respostas aos braços coloquial e abreviado no Gemini 3.8 Flash, três vezes cada, e aplica a checagem automática. As escolhas que o registro da v3 não fixou (temperatura, ordem, regra de decisão com duas leituras) estão no início do arquivo e valem desde antes da primeira resposta. `--plano` lista as 72 chamadas sem gerar.
+
 Não há notebook nesta versão. O script roda igual em CI e não depende de célula executada à mão. Um notebook, se entrar depois, deve chamar este arquivo em vez de copiar a contagem.
 
 ```bash

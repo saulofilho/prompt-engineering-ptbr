@@ -14,6 +14,8 @@ Os arquivos `poc_v0_tokenizacao.md` e `poc_v0_tokenizacao.json` são gerados por
 
 `poc_v3_abreviacoes.md` e `poc_v3_abreviacoes.json` são gerados por `poc/08_abreviacoes.py`.
 
+`poc_v3_compreensao.md` e `poc_v3_compreensao.json` são gerados por `poc/09_compreensao_abreviacoes.py`. Enquanto a execução não termina, o progresso fica em `.h10_parcial.json`, fora do git.
+
 Rode o script para criar ou atualizar. Não edite os números à mão.
 
 ## Dois hashes para `pares_v0.json`

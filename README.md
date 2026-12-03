@@ -137,7 +137,8 @@ prompt-engineering-ptbr/
 │   ├── 05_controlado.py
 │   ├── 06_contar_tokens_claude.py
 │   ├── 07_contar_tokens_gemini.py
-│   └── 08_abreviacoes.py
+│   ├── 08_abreviacoes.py
+│   └── 09_compreensao_abreviacoes.py
 └── evaluation/
     ├── automatico/
     ├── rubricas/
@@ -156,6 +157,12 @@ python3 -m venv .venv
 .venv/bin/python poc/04_gerar_e_avaliar.py
 .venv/bin/python poc/05_controlado.py
 .venv/bin/python poc/08_abreviacoes.py
+```
+
+A compreensão da v3 (H10) gera respostas no Gemini e fica fora do bloco acima. Rode num projeto do AI Studio sem faturamento; o script pede confirmação e a chave num prompt oculto, e retoma de onde parou se for interrompido:
+
+```bash
+.venv/bin/python poc/09_compreensao_abreviacoes.py
 ```
 
 Se `python3 -m venv` falhar por falta do pacote `python3-venv`, o `uv` cria o ambiente no lugar:
