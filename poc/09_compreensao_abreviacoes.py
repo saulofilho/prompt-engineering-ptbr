@@ -18,7 +18,7 @@ Escolhas fixadas aqui, antes de qualquer resposta (o registro não as fixou):
   pede diferença a favor dele nos DOIS. O script calcula as duas. Se
   divergirem, a H10 fica inconclusiva nesta execução.
 
-    python poc/09_compreensao_abreviacoes.py            # gera, retoma se interrompido
+    python poc/09_compreensao_abreviacoes.py            # pede a chave (oculta), confirma, gera
     python poc/09_compreensao_abreviacoes.py --plano    # mostra as 72 chamadas, sem gerar
 """
 
@@ -30,6 +30,7 @@ import json
 import os
 import sys
 import time
+import urllib.error
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -45,7 +46,8 @@ URL = f"https://generativelanguage.googleapis.com/v1beta/models/{MODELO}:generat
 BRACOS = ("pt_coloquial", "pt_abreviado")
 REPETICOES = 3
 PAUSA = 7  # segundos; o limite por minuto do nível gratuito não é publicado
-ESPERAS = (30, 60, 120)  # novas tentativas após 429, 500 ou 503
+ESPERAS = (30, 60, 120)  # novas tentativas após 429, 500, 503 ou demora
+LIMITE_RESPOSTA = 240  # segundos; o modelo raciocina antes de responder
 
 
 def carregar(nome: str, caminho: Path):
@@ -90,12 +92,17 @@ def gerar_resposta(gerar, segredo: str, mensagens: list[dict], dormir=time.sleep
     cabecalhos = {"x-goog-api-key": segredo, "content-type": "application/json"}
     for espera in (*ESPERAS, None):
         try:
-            return extrair(gerar.post(URL, {"contents": conteudos}, cabecalhos))
+            return extrair(gerar.post(URL, {"contents": conteudos}, cabecalhos, timeout=LIMITE_RESPOSTA))
         except gerar.ErroAPI as exc:
             if espera is None or exc.codigo not in (429, 500, 503):
                 raise
-            print(f"    HTTP {exc.codigo}; nova tentativa em {espera} s", flush=True)
-            dormir(espera)
+            motivo = f"HTTP {exc.codigo}"
+        except (TimeoutError, ConnectionError, urllib.error.URLError) as exc:
+            if espera is None:
+                raise
+            motivo = f"sem resposta ({type(exc).__name__})"
+        print(f"    {motivo}; nova tentativa em {espera} s", flush=True)
+        dormir(espera)
     raise AssertionError("inalcançável")
 
 
@@ -220,19 +227,29 @@ def markdown(rel: dict) -> str:
     return "\n".join(linhas) + "\n"
 
 
+def parece_chave(texto: str) -> bool:
+    return len(texto) >= 20 and " " not in texto
+
+
 def obter_chave(gerar) -> str:
+    """Chave primeiro, oculta: é o primeiro prompt, onde a pessoa cola."""
     if not sys.stdin.isatty():
         raise RuntimeError("rode num terminal: a chave e a confirmação são digitadas")
-    print(
-        "Isto gera respostas no Gemini. Use um projeto do AI Studio sem faturamento\n"
-        "(coluna Billing Tier com 'Set up billing'). Num projeto com faturamento, há cobrança."
-    )
-    if input("O projeto está sem faturamento? Digite sim para continuar: ").strip().lower() != "sim":
-        raise RuntimeError("cancelado antes de qualquer chamada")
     segredo = getpass.getpass("Chave da API do Gemini (não aparece, não é salva): ").strip()
     if not segredo:
         raise RuntimeError("chave vazia")
     gerar.validar_segredo(segredo)
+    print(
+        "Isto gera respostas no Gemini. Use um projeto do AI Studio sem faturamento\n"
+        "(coluna Billing Tier com 'Set up billing'). Num projeto com faturamento, há cobrança."
+    )
+    resposta = input("O projeto está sem faturamento? Digite sim para continuar: ").strip()
+    if parece_chave(resposta):
+        raise RuntimeError(
+            "isso parece uma chave e apareceu na tela: apague-a no AI Studio e crie outra"
+        )
+    if resposta.lower() != "sim":
+        raise RuntimeError("cancelado antes de qualquer chamada")
     return segredo
 
 

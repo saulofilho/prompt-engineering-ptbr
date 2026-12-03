@@ -127,7 +127,7 @@ def erro_publicavel(exc: Exception) -> str:
     return f"falha na chamada ({type(exc).__name__})"
 
 
-def post(url: str, payload: dict, headers: dict) -> dict:
+def post(url: str, payload: dict, headers: dict, timeout: float = 90) -> dict:
     pedido = urllib.request.Request(
         url,
         data=json.dumps(payload).encode("utf-8"),
@@ -136,7 +136,7 @@ def post(url: str, payload: dict, headers: dict) -> dict:
     )
     try:
         abridor = urllib.request.build_opener(SemRedirecionamento)
-        with abridor.open(pedido, timeout=90) as resposta:
+        with abridor.open(pedido, timeout=timeout) as resposta:
             return json.loads(resposta.read().decode("utf-8"))
     except urllib.error.HTTPError as exc:
         corpo = exc.read().decode("utf-8", errors="replace")

@@ -46,7 +46,7 @@ def test_resposta_bloqueada_vira_texto_vazio():
 def test_nova_tentativa_so_para_limite_e_falha_do_servidor(monkeypatch):
     respostas = iter([gerar.ErroAPI(429, "limite"), gerar.ErroAPI(503, "ocupado"), {"candidates": []}])
 
-    def post(*args):
+    def post(*args, **kwargs):
         r = next(respostas)
         if isinstance(r, Exception):
             raise r
@@ -58,13 +58,13 @@ def test_nova_tentativa_so_para_limite_e_falha_do_servidor(monkeypatch):
     assert esperas == [30, 60]
     assert saida["texto"] == ""
 
-    monkeypatch.setattr(gerar, "post", lambda *a: (_ for _ in ()).throw(gerar.ErroAPI(400, "ruim")))
+    monkeypatch.setattr(gerar, "post", lambda *a, **k: (_ for _ in ()).throw(gerar.ErroAPI(400, "ruim")))
     with pytest.raises(gerar.ErroAPI):
         h10.gerar_resposta(gerar, "k", [{"role": "user", "content": "oi"}], esperas.append)
 
 
 def test_desiste_depois_das_esperas(monkeypatch):
-    monkeypatch.setattr(gerar, "post", lambda *a: (_ for _ in ()).throw(gerar.ErroAPI(429, "limite")))
+    monkeypatch.setattr(gerar, "post", lambda *a, **k: (_ for _ in ()).throw(gerar.ErroAPI(429, "limite")))
     esperas = []
     with pytest.raises(gerar.ErroAPI):
         h10.gerar_resposta(gerar, "k", [{"role": "user", "content": "oi"}], esperas.append)
@@ -74,7 +74,7 @@ def test_desiste_depois_das_esperas(monkeypatch):
 def test_reprompt_quando_formato_falha(monkeypatch):
     enviados = []
 
-    def post(url, payload, headers):
+    def post(url, payload, headers, timeout=None):
         enviados.append(payload["contents"])
         texto = "sem formato" if len(enviados) == 1 else "ok"
         return {"candidates": [{"content": {"parts": [{"text": texto}]}}]}
@@ -131,3 +131,27 @@ def test_resumo_conta_formato_sem_reprompt_e_alucinacao():
         "alucinacoes": 1,
     }
     assert r["pt_abreviado"]["nota_media"] is None
+
+
+def test_reconhece_chave_colada_na_confirmacao():
+    assert h10.parece_chave("AQ." + "x" * 40)
+    assert h10.parece_chave("AIza" + "y" * 35)
+    assert not h10.parece_chave("sim")
+    assert not h10.parece_chave("não sei")
+
+
+def test_nova_tentativa_quando_a_resposta_demora(monkeypatch):
+    tentativas = []
+
+    def post(url, payload, headers, timeout):
+        tentativas.append(timeout)
+        if len(tentativas) == 1:
+            raise TimeoutError("The read operation timed out")
+        return {"candidates": [{"content": {"parts": [{"text": "ok"}]}}]}
+
+    monkeypatch.setattr(gerar, "post", post)
+    esperas = []
+    saida = h10.gerar_resposta(gerar, "k", [{"role": "user", "content": "oi"}], esperas.append)
+    assert saida["texto"] == "ok"
+    assert esperas == [30]
+    assert tentativas == [h10.LIMITE_RESPOSTA, h10.LIMITE_RESPOSTA]
