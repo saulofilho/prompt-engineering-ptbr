@@ -67,7 +67,7 @@ Portuguese README: [run the pilot](README.md#rodar-o-piloto) and
 Pre-registered before counting, with thresholds fixed in advance. Outcomes are
 descriptive (n = 12, texts written for the study); none generalizes on its own.
 Full text: [`HIPOTESES.md`](HIPOTESES.md), [`HIPOTESES-v1.md`](HIPOTESES-v1.md),
-[`HIPOTESES-v2.md`](HIPOTESES-v2.md).
+[`HIPOTESES-v2.md`](HIPOTESES-v2.md), [`HIPOTESES-v3.md`](HIPOTESES-v3.md).
 
 | # | Claim (short) | Status |
 | --- | --- | --- |
@@ -79,6 +79,8 @@ Full text: [`HIPOTESES.md`](HIPOTESES.md), [`HIPOTESES-v1.md`](HIPOTESES-v1.md),
 | **H6** Controlled form | `pt_controlado` instruction tokens are **not** ≥15% below `pt_otimizado`. | Measured v1 |
 | **H7** Output format | Same question, answer in one of three formats (sentences, Mermaid, HTML); decided only with API `usage`. | No number yet |
 | **H8** Externalization & omission | People omit fewer required criteria under a closed checklist than in free writing. | Design only — no participant |
+| **H9** Abbreviations & tokens | Abbreviating common words (“vc”, “q”, “pfv”) in `pt_coloquial` does **not** cut full-prompt tokens by ≥2% on `o200k_base`. | Registered — no count yet |
+| **H10** Abbreviations & understanding | Abbreviated prompts do **not** score higher on the automatic rubric, nor need fewer reprompts. | Registered — no model call yet |
 
 ## Measured so far
 

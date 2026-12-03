@@ -88,6 +88,10 @@ Não promover o percentual do piloto a “o português custa X% a mais”. Não 
 
 H6 e H7 estão em `HIPOTESES-v1.md`. O braço `pt_controlado` repete os marcadores do otimizado, com no máximo 20 palavras por segmento, e não pede a sigla ASD-STE100. A contagem está em `benchmarks/results/poc_v1_controlado.md`. H7 registra o estímulo de três formatos de saída e não tem token de resposta enquanto a API não devolver o `usage`.
 
+## Versão v3
+
+H9 e H10 estão em `HIPOTESES-v3.md`. O braço `pt_abreviado` é o `pt_coloquial` com um mapa fixo de abreviações, aplicado fora dos marcadores, e o léxico mede pares como “quando” e “qd”. H9 decide por tokens no `o200k_base`. H10 compara a nota automática da rubrica v0 nas respostas aos dois braços.
+
 ## Versão v2
 
 H8 está em `HIPOTESES-v2.md`. O desfecho primário é omissão de critério necessário, em escrita livre contra lista fechada, com avaliador cego. Não há participante. Token do prompt produzido, se for contado, não decide H8.

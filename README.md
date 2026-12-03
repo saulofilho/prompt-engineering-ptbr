@@ -28,7 +28,7 @@ O índice completo está abaixo; a seção [Rodar o piloto](#rodar-o-piloto) tra
 
 ---
 
-Repositório aberto para estudar como escrever prompts em português e quanto isso custa em tokens, e um plugin de skills para o agente aplicar esse método. O manifesto está em [`MANIFESTO.md`](MANIFESTO.md). As hipóteses de token, registradas antes da contagem, estão em [`HIPOTESES.md`](HIPOTESES.md) e [`HIPOTESES-v1.md`](HIPOTESES-v1.md). A tese sobre quem escreve, ainda sem participante, está em [`HIPOTESES-v2.md`](HIPOTESES-v2.md). A entrada do plugin está em [`skills/using-prompt-ptbr/SKILL.md`](skills/using-prompt-ptbr/SKILL.md).
+Repositório aberto para estudar como escrever prompts em português e quanto isso custa em tokens, e um plugin de skills para o agente aplicar esse método. O manifesto está em [`MANIFESTO.md`](MANIFESTO.md). As hipóteses de token, registradas antes da contagem, estão em [`HIPOTESES.md`](HIPOTESES.md) e [`HIPOTESES-v1.md`](HIPOTESES-v1.md). A tese sobre quem escreve, ainda sem participante, está em [`HIPOTESES-v2.md`](HIPOTESES-v2.md). O teste de abreviações como “vc” e “qd” está registrado em [`HIPOTESES-v3.md`](HIPOTESES-v3.md), ainda sem contagem. A entrada do plugin está em [`skills/using-prompt-ptbr/SKILL.md`](skills/using-prompt-ptbr/SKILL.md).
 
 A tese pública é esta: prompts em português podem ser claros, acessíveis e adequados ao contexto lusófono. O custo de tokenização em relação ao inglês é real e depende do vocabulário. Ele não se resolve com a sigla ABNT, com a retirada de acentos nem com a obrigação de pensar em inglês. Resolve-se, quando se resolve, com instrução menos ambígua e com medição do fluxo inteiro: entrada, saída e retrabalho.
 
@@ -52,6 +52,7 @@ No Cursor, abra este repositório: a pasta `.cursor/skills` repete `skills/`, po
 - [Hipóteses](HIPOTESES.md). H1 a H5 pré-registradas, com limiar, escopo e o que uma contagem de tokens não pode decidir.
 - [Hipóteses v1](HIPOTESES-v1.md). H6, forma controlada contra a instrução otimizada, e H7, formato da saída, ainda sem chamada de modelo.
 - [Hipóteses v2](HIPOTESES-v2.md). H8, omissão de critério por quem escreve, com lista fechada contra escrita livre. Desenho registrado, ainda sem participante.
+- [Hipóteses v3](HIPOTESES-v3.md). H9, abreviar palavras comuns (“vc”, “q”, “pfv”) e os tokens, e H10, abreviar e a compreensão. Registradas antes da contagem.
 - [Metodologia](docs/metodologia.md). Braços pareados, métricas, razão das somas, tokenizadores e ameaças à validade do piloto.
 - [Referências](docs/referencias.md). Fontes em formato de referência, com o que cada uma sustenta e o que não sustenta.
 
@@ -102,6 +103,7 @@ prompt-engineering-ptbr/
 ├── HIPOTESES.md
 ├── HIPOTESES-v1.md
 ├── HIPOTESES-v2.md
+├── HIPOTESES-v3.md
 ├── AGENTS.md
 ├── .cursor-plugin/plugin.json
 ├── .cursor/skills/

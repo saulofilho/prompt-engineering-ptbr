@@ -1,0 +1,39 @@
+{
+  "versao": "v3",
+  "nota": "Registrado com HIPOTESES-v3.md, antes de qualquer contagem. O mapa vale só para a instrução pt_coloquial, por palavra inteira, nunca dentro de marcadores_pt. O léxico é descritivo e não recomenda abreviar.",
+  "mapa": [
+    {"completa": "você", "abreviada": "vc"},
+    {"completa": "vocês", "abreviada": "vcs"},
+    {"completa": "que", "abreviada": "q"},
+    {"completa": "por favor", "abreviada": "pfv"},
+    {"completa": "obrigado", "abreviada": "obg"},
+    {"completa": "obrigada", "abreviada": "obg"},
+    {"completa": "também", "abreviada": "tb"},
+    {"completa": "tudo", "abreviada": "td"},
+    {"completa": "porque", "abreviada": "pq"},
+    {"completa": "para", "abreviada": "pra"},
+    {"completa": "não", "abreviada": "n"}
+  ],
+  "lexico": [
+    {"completa": "você", "abreviada": "vc"},
+    {"completa": "vocês", "abreviada": "vcs"},
+    {"completa": "quando", "abreviada": "qd"},
+    {"completa": "que", "abreviada": "q"},
+    {"completa": "porque", "abreviada": "pq"},
+    {"completa": "por favor", "abreviada": "pfv"},
+    {"completa": "obrigado", "abreviada": "obg"},
+    {"completa": "também", "abreviada": "tb"},
+    {"completa": "tudo", "abreviada": "td"},
+    {"completa": "para", "abreviada": "pra"},
+    {"completa": "não", "abreviada": "n"},
+    {"completa": "beleza", "abreviada": "blz"},
+    {"completa": "mensagem", "abreviada": "msg"},
+    {"completa": "hoje", "abreviada": "hj"},
+    {"completa": "depois", "abreviada": "dps"},
+    {"completa": "comigo", "abreviada": "cmg"},
+    {"completa": "mesmo", "abreviada": "msm"},
+    {"completa": "qualquer", "abreviada": "qlq"},
+    {"completa": "valeu", "abreviada": "vlw"},
+    {"completa": "abraços", "abreviada": "abs"}
+  ]
+}
